@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --color-purple: #7e1e9b;
+  --color-gray: #e5e7eb;
+}
+
+@layer base {
+  a {
+    color: var(--color-purple);
+    font-weight: 600;
+  }
+
+  a:hover {
+    color: var(--color-purple);
+    opacity: 0.8;
+  }
+
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
